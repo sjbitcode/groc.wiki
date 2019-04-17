@@ -21,7 +21,7 @@ groc breakdown --month=01
 
 **[ list ]**
 
-Lists the latest 50 purchases by default, unless otherwise specified by the `--limit` flag.
+Lists the latest 50 purchases by default, unless otherwise specified by the `--limit` flag. To see detailed output, such as purchase id, use the `--verbose` flag.
 ```
 groc list --limit 10
 ```
@@ -42,4 +42,11 @@ groc add --source ./my-purchases/
 Delete a purchase by id. Passing the flag `--dry-run` will output files to be deleted without actually deleting it.
 ```
 groc delete --id 2 --dry-run
+```
+
+**[ init ]**
+
+Create a groc database. If a database already exists, the command will abort. Passing the flag `--force` will delete an existing database and create a new one. To see detailed output, use the `--verbose` flag.
+```
+groc init --force
 ```
