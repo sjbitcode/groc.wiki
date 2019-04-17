@@ -5,7 +5,7 @@ Groc is a simple Python cli to help you manage your grocery bills  🗒
 
 # Usage
 ```
-groc [flag] [COMMAND]
+groc [COMMAND] [flags]
 ```
 See also `groc --help`.
 
