@@ -50,3 +50,10 @@ Create a groc database. If a database already exists, the command will abort. Pa
 ```
 groc init --force
 ```
+
+**[ reset ]**
+
+Reset a groc database by deleting all entries. The database and schema will not be deleted, so this does not require an init from the user. To see detailed output, use the `--verbose` flag.
+```
+groc reset --verbose
+```
