@@ -1,3 +1,4 @@
+```python
 purchase_total = "SUM(p.total) AS total"
 purchase_count = "COUNT(p.id) AS purchase_count"
 purchase_date = "p.purchase_date AS date"
@@ -68,3 +69,4 @@ total_per_store_with_purchase_count = """SELECT
 FROM store s 
 INNER JOIN purchase p ON s.id = p.store_id
 GROUP BY store_name;"""
+```
